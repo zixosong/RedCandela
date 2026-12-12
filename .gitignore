@@ -1,0 +1,8 @@
+.firebaserc
+.firebase/
+firebase-debug*.log
+**/node_modules/
+functions/shared/
+functions/.env*
+!functions/.env.example
+.DS_Store
